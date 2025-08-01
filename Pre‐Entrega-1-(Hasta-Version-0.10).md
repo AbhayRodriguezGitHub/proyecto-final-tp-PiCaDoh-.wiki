@@ -29,4 +29,4 @@
 
 **- Errores con imagenes de las cartas:** Cuando entraba a PantallaBatalla las imagenes de las cartas aparecian todas negras, aun asi cambiando de un array a clases hijas las mismas, El error no era de imagen, Era en las clases anteriores (PantallaSeleccionTropa y PantallaSeleccionEfecto) Una vez que seleccionabas las cartas se ponia el dispose() para ahorrar memoria, Pero esto lo que hacia era limpiar la imagen de la carta, Se quito el dispose() y las imagenes de las cartas se ven sin problemas.
 
-**- Error de Botones: **Arreglo con ayuda del Visor de Coordenadas.
+**- Error de Botones:** Arreglo con ayuda del Visor de Coordenadas.

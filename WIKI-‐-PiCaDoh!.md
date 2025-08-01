@@ -45,8 +45,8 @@ A continuación, se presentan representaciones visuales preliminares del juego p
 El campo de juego se dividirá en zonas específicas:
 
 - **5 casillas de invocación para cartas tipo personaje por jugador**, ubicadas horizontalmente.
-- **2 casillas para cartas tipo efecto** por jugador, posicionadas arriba o debajo de las de personaje.
-- **1 casilla central compartida**, donde se invocará automáticamente una carta tipo campo cada 5 turnos, la cual afectará las condiciones del juego para ambos jugadores.
+- **1 casilla para carta tipo efecto** por jugador, posicionadas debajo de las de personaje.
+
 
 Asi tenemos planeado que sea el campo de batalla, con una vista superior al campo:
 ![img1](https://github.com/user-attachments/assets/ce59dea3-af30-47cf-a817-1ac6c9379287)
@@ -67,10 +67,9 @@ Cada carta contará con los siguientes elementos visuales:
 
 - Imagen central del personaje, efecto o campo.
 - Nombre de la carta.
-- Nivel (solo en cartas tipo personaje).
-- Valores de **ATK** y **DEF** para las cartas tipo personaje.
+- Nivel (solo en cartas tipo tropa).
+- Valores de **ATK** y **DEF** (solo en cartas tipo tropa)
 - Breve texto del efecto (solo en cartas tipo efecto).
-- En el caso del LORE, una ventana emergente mostrará la historia completa del personaje.
 
 [Diseño de Carta] 
 (Aquí haremos una fusión entre diferentes tipos de cómo es la carta, con cartas como las de *Yu-Gi-Oh!*, *Magic: The Gathering*, *Hearthstone*). Cartas en las que nos basaremos, pero obviamente dándole originalidad y nuestro estilo)
